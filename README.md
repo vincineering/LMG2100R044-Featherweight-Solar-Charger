@@ -1,2 +1,2 @@
-# LMG2100R044: Featherweight Solar Charger
-Flight-optimized synchronous GaN boost converter: ultralight, high efficiency, built for solar drones.
+# LMG2100R044: Featherweight Bidirectional Solar Charger
+100V 35A Synchronous GaN-based DC-DC converter: ultralight, bidirectional highly-efficient over wide range. Built for solar drones & solar cars.
